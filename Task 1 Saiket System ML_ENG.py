@@ -86,7 +86,7 @@ print("\nFinal Missing Values Count:", df.isnull().sum().sum())
 print("\nFinal Data Types:")
 print(df.dtypes)
 
-print("\n✅ TASK 1 COMPLETED SUCCESSFULLY!")
+print("\n TASK 1 COMPLETED SUCCESSFULLY!")
 
 
 # Task 2: Train-Test Split
@@ -197,9 +197,9 @@ print(y_train.value_counts(normalize=True))
 print("\nChurn Distribution in Testing Set:")
 print(y_test.value_counts(normalize=True))
 
-print("\n✅ TASK 2 COMPLETED SUCCESSFULLY!")
+print("\n TASK 2 COMPLETED SUCCESSFULLY!")
 print("\n============================================")
-print("ALL TASKS COMPLETED SUCCESSFULLY 🎯")
+print("ALL TASKS COMPLETED SUCCESSFULLY ")
 print("============================================")
 
 
@@ -236,7 +236,7 @@ y_selected = df["Churn"]
 
 print("\nShape of Selected Feature Dataset:", X_selected.shape)
 
-print("\n✅ TASK 3 COMPLETED SUCCESSFULLY!")
+print("\n TASK 3 COMPLETED SUCCESSFULLY!")
 
 
 
@@ -263,7 +263,7 @@ print("• Provides interpretable coefficients")
 print("\nModel Configuration:")
 print(model)
 
-print("\n✅ TASK 4 COMPLETED SUCCESSFULLY!")
+print("\n TASK 4 COMPLETED SUCCESSFULLY!")
 
 
 # ============================================
@@ -303,7 +303,7 @@ print(coefficients.sort_values(ascending=False))
 
 print("\nModel Intercept:", model.intercept_[0])
 
-print("\n✅ TASK 5 COMPLETED SUCCESSFULLY!")
+print("\n TASK 5 COMPLETED SUCCESSFULLY!")
 
 
 # ============================================
@@ -350,5 +350,5 @@ print(confusion_matrix(y_test_sel, y_pred))
 print("\nClassification Report:")
 print(classification_report(y_test_sel, y_pred))
 
-print("\n✅ TASK 6 COMPLETED SUCCESSFULLY!")
-print("\n🎯 ALL 6 TASKS COMPLETED SUCCESSFULLY 🎯")
+print("\n TASK 6 COMPLETED SUCCESSFULLY!")
+print("\n ALL 6 TASKS COMPLETED SUCCESSFULLY ")
